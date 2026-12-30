@@ -17,7 +17,7 @@ Use this notebook for trades lasting minutes to weeks. Copy the template for eac
 
 ## Ideas
 
-**Untested research notes.** S1 and S2 manage exits for existing holdings. S3 and S4 decide when to trade. The time horizon is our filing choice. Actual holding times can vary.
+**Untested research notes.** S1 and S2 manage exits for existing holdings. S3 and S4 decide when to trade. S5 selects which stocks to hold. The time horizon is our filing choice. Actual holding times can vary.
 
 ### S1 Alpaca
 
@@ -50,3 +50,13 @@ Use this notebook for trades lasting minutes to weeks. Copy the template for eac
 **What can go wrong?** A sudden rally can create large losses on the short side. The code counts price bars, so 10 hourly bars and 10 daily bars give different signals.
 
 [Source code](https://github.com/kernc/backtesting.py/blob/ca2e2611621e472542ba90f7243a1fa06a7d7108/backtesting/test/_test.py#L61-L76)
+
+### S5 Microsoft Qlib
+
+**Replace lower-ranked holdings.** In Qlib’s TopkDropout strategy, a separate model scores the stocks. With the default ranking methods, compare the holdings with the strongest available alternatives. Replace weaker holdings only when alternatives rank higher, subject to trading and minimum holding restrictions.
+
+**Example.** With a full portfolio of 20 stocks and a replacement limit of two, compare the 20 holdings with the two best outsiders. If only one outsider ranks in the top 20, plan one swap. These numbers illustrate a daily review, and can be changed.
+
+**What can go wrong?** A model can fit old data by chance. Frequent swaps add costs even when the score difference is tiny. Test the scores against a simple past-return ranking on unseen dates.
+
+[Source code](https://github.com/microsoft/qlib/blob/8a165037314818e6d6b93dc165841e5582063a74/qlib/contrib/strategy/signal_strategy.py#L74-L245)
