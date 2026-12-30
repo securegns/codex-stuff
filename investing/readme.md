@@ -9,6 +9,26 @@ Use this folder to collect investing ideas and test when they work, when they lo
 
 Each notebook has a template. When a rule comes from an open-source tool, link to the exact GitHub file and commit so we can reproduce it even if the code changes. Treat each rule as a hypothesis. Record losing cases alongside profitable ones.
 
+## Open-source tools and trading rules
+
+Start with the **rule** column for plain English. Each note links to the exact code version reviewed. A broker SDK is a library a broker publishes for developers. The first two projects document real brokerage features. We have no evidence that brokers trade their own money using these sample strategies.
+
+| GitHub project | Role and license | What we verified | Rule |
+| --- | --- | --- | --- |
+| [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | Broker SDK · Apache-2.0 | [Alpaca’s order guide](https://docs.alpaca.markets/us/v1.1/docs/orders-at-alpaca) describes trailing stops. | [S1 · Trailing sell stop](short-term-profit.md#s1-alpaca) |
+| [zerodha/pykiteconnect](https://github.com/zerodha/pykiteconnect) | Broker SDK · MIT | [Zerodha’s guide](https://support.zerodha.com/category/trading-and-markets/charts-and-orders/gtt/articles/what-is-the-good-till-triggered-gtt-feature) explains paired sell triggers. | [S2 · Two possible exits](short-term-profit.md#s2-zerodha) |
+| [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | Live trading engine · Apache-2.0 | [QuantConnect documents live broker connections](https://www.quantconnect.com/docs/v2/lean-cli/live-trading/brokerages). | [S3 · Follow a rising market](short-term-profit.md#s3-lean) |
+| [kernc/backtesting.py](https://github.com/kernc/backtesting.py) | Backtesting · AGPL-3.0 | A strategy from the project’s test suite. | [S4 · Reverse on a crossover](short-term-profit.md#s4-backtestingpy) |
+| [quantopian/zipline](https://github.com/quantopian/zipline) | Historical live platform · Apache-2.0 | [Quantopian used Zipline for live trading](https://github.com/quantopian/zipline#readme). This is a historical example. | [L1 · Check the longer trend](long-term-profit.md#l1-zipline) |
+| [pmorissette/bt](https://github.com/pmorissette/bt) | Portfolio testing · MIT | The project’s monthly rebalancing example. | [L2 · Restore equal weights](long-term-profit.md#l2-bt) |
+| [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | Portfolio construction · MIT | An optimizer that estimates a lower-risk mix. | [L3 · Aim for smaller swings](long-term-profit.md#l3-pyportfolioopt) |
+
+### Adding another project
+
+1. Check the license and link to evidence of who uses it. Distinguish broker-published tools, live integrations and research examples.
+2. Give the rule the next S or L number. Link to the exact commit and lines, explain the trigger and action, and include one way it can fail.
+3. Link the table row to the note. Keep the rule marked untested until we record results after costs on data outside the development period.
+
 ## What can we invest in or trade?
 
 Availability depends on the country, broker and account. Check the product's terms before assuming a particular leverage level is available.
