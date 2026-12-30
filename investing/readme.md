@@ -162,7 +162,7 @@ Availability depends on the country, broker and account. Check the product's ter
 | Diversified exposure | Broad-market index funds and ETFs | Hold a basket of investments through one fund. | The whole market can fall. |
 | Leveraged long | +3× or +5× exchange-traded products | Aim to multiply a benchmark's gain or loss over a stated period, often one day. | A sharp drop can wipe out the investment. |
 | Inverse (short) | −1×, −3× or −5× exchange-traded products | Aim to move opposite the benchmark over the stated period. | A rising benchmark causes losses, amplified at −3× and −5×. |
-| Derivatives | Contracts for difference (CFDs) | Trade a price change with a broker, long or short, without owning the asset. | Leverage magnifies losses. Overnight financing and forced closure can affect results. |
+| Derivatives | Contracts for difference (CFDs) | **Buy to open (go long)** if you expect the price to rise. **Sell to open (go short)** if you expect it to fall. Neither position gives you ownership of the asset. | Leverage magnifies losses. Overnight financing and forced closure can affect results. |
 | Derivatives | Options | A call gives the buyer the right to buy and a put gives the right to sell at a set price under the contract's expiry terms. | Buyers can lose the full premium. Some sellers face unlimited losses. |
 | Digital assets | Spot crypto | Buy a digital asset directly. | Prices can swing sharply, and custody adds risk. |
 
