@@ -2,12 +2,47 @@
 
 Use this folder to collect investing ideas and test when they work, when they lose money and what they cost. Start with the question you want to answer.
 
+**[Check holidays and overnight costs before trading](#pre-trade-and-overnight-checklist)**
+
 | Notebook | When to use it | Example question |
 | --- | --- | --- |
 | [Short-term profit](short-term-profit.md) | A trade lasting minutes to weeks | After a breakout, does the price keep rising enough to cover trading costs? |
 | [Long-term profit](long-term-profit.md) | An investment held for months to years | Do companies with growing cash flow outperform a broad market index over five years? |
 
 Each notebook has a template. When a rule comes from an open-source tool, link to the exact GitHub file and commit so we can reproduce it even if the code changes. Treat each rule as a hypothesis. Record losing cases alongside profitable ones.
+
+## Pre-trade and overnight checklist
+
+**Before opening a position and again before each overnight hold, check two deadlines for every instrument.** When is the last chance to trade, and when does the broker apply funding? Set a reminder ahead of whichever comes first.
+
+### Market hours and holidays
+
+- [ ] Check each index separately through the planned exit date. Compare the underlying stock exchange calendar, the fund or futures exchange if relevant, and the broker’s holiday hours for the exact contract.
+- [ ] Record early closes, full holidays and the next tradable session in your local time. Recheck when countries change their clocks on different dates.
+- [ ] If one market closes while another stays open, can you still adjust both positions? A CFD may keep trading while the underlying shares are closed, with wider spreads.
+
+Copy one row per instrument, including any hedge. Include the date and time zone with each time.
+
+| Index and product | Last time to trade | Next open | Funding cutoff | Days charged | Estimated cost or credit |
+| --- | --- | --- | --- | --- | --- |
+| ___ | ___ | ___ | ___ | ___ | ___ |
+
+### Financing by product
+
+- [ ] **Cash index CFDs** — Check the broker’s long or short rate, markup, cutoff and weekend or holiday multiplier. A single adjustment can cover several days. A short position can still incur a charge.
+- [ ] **Futures and futures-based CFDs** — Check expiry, the cost of switching to the next contract and any separate broker fees. Financing may already be reflected in the price.
+- [ ] **Leveraged and inverse funds or notes** — Check embedded financing, management fees and the [daily reset](#how-to-read-the-multipliers). Buying with cash usually avoids a separate broker margin loan. Borrowing to buy can add interest.
+- [ ] **Shares bought on margin or sold short** — Check interest on the borrowed balance or the stock borrow fee, including how the broker counts non-trading days.
+
+**Example for a cash CFD.** If €2,000 of margin supports €10,000 of exposure, and the broker charges 7.3% annually on that exposure for three days using a 365-day year, the cost is €10,000 × 0.073 × 3 ÷ 365 = **€6**. Use the broker’s actual rate and day count. A holiday alone cannot tell you the charge.
+
+### Decision before the close
+
+- [ ] Check for higher holiday margin requirements. Estimate the loss if prices reopen sharply against you, including funding. An ordinary stop can fill beyond its trigger.
+- [ ] Record **hold, reduce or close** and the reason. If you plan to exit, confirm the order filled before trading stops.
+- [ ] After reopening, compare the actual funding adjustment and execution price with your estimates. Record any differences for next time.
+
+**Where to check.** The [NYSE calendar](https://www.nyse.com/trade/hours-calendars) lists closures and early finishes. [IG Australia’s cash index example](https://www.ig.com/au/help-and-support/articles/586984-how-is-funding-on-other-markets-calculated) illustrates three days of Friday funding. Other brokers and contracts can use different schedules. Always check the current notice for your account.
 
 ## What to study first
 
