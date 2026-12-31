@@ -8,7 +8,7 @@ Add one row per exercise. Link the exercise name to its notes below. Give each r
 
 | ID | Date | Exercise | Rule and version | Net profit or loss | Outcome | Lesson or next step |
 | --- | --- | --- | --- | --- | --- | --- |
-| E001 | 30 Dec 2026 | [US sector ETFs](#e001-us-sector-etfs) | Mean reversion vs momentum | **−€4.21 (−0.42%)** | Mixed signals, net loss | Test entry confirmation and match trading hours. |
+| E001 | 30 Dec 2026 | [US sector ETFs](#e001-us-sector-etfs) | Mean reversion vs momentum | **−€1.37 (−0.14%)** unrealised | Pending · mixed signals | Confirm reversals and enforce the planned exit. |
 
 ## How to judge the outcome
 
@@ -24,11 +24,17 @@ Record the **money made or lost after costs** separately from **whether the rule
 
 ### E001 US sector ETFs
 
-| What we tried | Next morning | What worked or failed | Variables to check next time |
-| --- | --- | --- | --- |
-| **Technology (SXLK) · €500** — Buy the weakest of 11 sectors after a 1.49% fall in five sessions (mean reversion). | **−1.13%** | We bought without a confirmed rebound. AI profit and rate concerns may have added pressure. | Test a close above the prior day’s high. Check volume, market sentiment, inflation and Fed announcements. |
-| **Energy (SXLE) · €500** — Follow a 4.29% rise in five sessions (momentum). | **+0.59%** | The uptrend continued despite higher crude inventories and a roughly 3% oil price drop. | Check sector performance vs the S&P 500, oil prices and inventory releases. |
-| **Portfolio · €1,000** — Trade European listings using US backtest signals. | **−€4.21** | The ETF moves imply −€2.70. The remaining €1.51 is unexplained. | Verify FX, fees and spreads. Retest with European trading hours and fixed entry and exit times. |
+**Opened 30 Dec 2026 · Updated 31 Dec 2026 at 12:11 PM** · €500 per ETF, no leverage. Portfolio value **€998.63**, up **€2.84** since the morning check. Both positions remain open.
+
+| What we tried | 31 Dec morning | 12:11 PM | What worked or failed | What to check next |
+| --- | --- | --- | --- | --- |
+| **Technology (SXLK)** · Mean reversion after a 1.49% five-session fall, weakest of 11 sectors | −1.13% | **−€5.42 (−1.09%)** | We entered before a rebound. Inflation, rate expectations and AI profitability concerns may have weighed on sentiment. | Test a close above the prior high with stronger institutional volume. Track sentiment, Treasury yields and Fed expectations. |
+| **Energy (SXLE)** · Momentum after a 4.29% five-session gain | +0.59% | **+€5.55 (+1.11%)** | Direction right. Oil initially fell about 3% after an inventory surprise. A later reported 6% oil rally amid geopolitical tensions may have helped. The model missed that catalyst. | Track crude inventories, oil prices, geopolitical news and sector strength versus the S&P 500. |
+| **Portfolio** · Two sectors, European listings, US backtest | −€4.21 (−0.42%) | **−€1.37 (−0.14%)** | Energy offset the technology loss, but we held past the planned exit. | Match European and US trading hours, set an exit deadline and include currency conversion, fees and spreads. |
+
+**Cost check.** The reported ETF amounts sum to +€0.13. The €1.50 difference from the portfolio result remains unexplained (€1.51 in the morning). Verify against the broker statement before attributing it to currency conversion.
+
+**Decision.** Retest each change separately. One mixed result does not establish consistent profitability.
 
 ### Exercise template
 
