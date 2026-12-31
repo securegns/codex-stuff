@@ -4,10 +4,11 @@
 
 ## Exercise log
 
-Add one row per exercise, starting with **E001**. Link the exercise name to its notes below. Give each retest a new ID so we can compare versions without losing earlier results.
+Add one row per exercise. Link the exercise name to its notes below. Give each retest a new ID so we can compare versions without losing earlier results.
 
 | ID | Date | Exercise | Rule and version | Net profit or loss | Outcome | Lesson or next step |
 | --- | --- | --- | --- | --- | --- | --- |
+| E001 | 30 Dec 2026 | [US sector ETFs](#e001-us-sector-etfs) | Mean reversion vs momentum | **−€4.21 (−0.42%)** | Mixed signals, net loss | Test entry confirmation and match trading hours. |
 
 ## How to judge the outcome
 
@@ -20,6 +21,16 @@ Record the **money made or lost after costs** separately from **whether the rule
 - **Pending** — The exercise is still open.
 
 ## Exercise notes
+
+### E001 US sector ETFs
+
+| What we tried | Next morning | What worked or failed | Variables to check next time |
+| --- | --- | --- | --- |
+| **Technology (SXLK) · €500** — Buy the weakest of 11 sectors after a 1.49% fall in five sessions (mean reversion). | **−1.13%** | We bought without a confirmed rebound. AI profit and rate concerns may have added pressure. | Test a close above the prior day’s high. Check volume, market sentiment, inflation and Fed announcements. |
+| **Energy (SXLE) · €500** — Follow a 4.29% rise in five sessions (momentum). | **+0.59%** | The uptrend continued despite higher crude inventories and a roughly 3% oil price drop. | Check sector performance vs the S&P 500, oil prices and inventory releases. |
+| **Portfolio · €1,000** — Trade European listings using US backtest signals. | **−€4.21** | The ETF moves imply −€2.70. The remaining €1.51 is unexplained. | Verify FX, fees and spreads. Retest with European trading hours and fixed entry and exit times. |
+
+### Exercise template
 
 Copy the template below for each exercise. Use “unknown” for missing figures. Keep the original result intact when a rule changes.
 
